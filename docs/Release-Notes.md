@@ -1,8 +1,8 @@
-# Release notes: 1.0.0-rc.7
+# Release notes: 1.0.0-rc.8
 
-- Classic and modern dyeable pedestrian footbridges with stairs and decks that join at any width.
-- Decorative straight Create and UK concrete track overlays that move with glued Create contraptions.
-- Includes the automatic station door and sensor fixes from rc.6.
+- Classic and modern footbridge decks now form open corners. Railings follow the exposed edges, and stair entrances stay clear.
+- Footbridge stair models render up to 53 fewer hidden faces per block. FPS gains depend on the scene and shader settings.
+- If an existing corner retains its old railings, break and replace a deck block at the join to refresh the nearby pieces.
 
 This is a **prerelease candidate** for Minecraft 1.21.1, NeoForge 21.1.251 and
 Create 6.0.10. Existing world data and block/item IDs are preserved.
