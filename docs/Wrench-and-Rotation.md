@@ -40,4 +40,3 @@ pick up these structures.
 
 The linked Create signal still determines the aspect. Turning a UK repeater head
 changes its physical facing, without changing the track signal's authority.
-

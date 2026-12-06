@@ -51,4 +51,3 @@ Rotate with the Create wrench. Sneak-wrench picks up a piece. Slabs retain upper
 ## Building layouts
 
 Parking straight/corner/T/end pieces form open bays. Rotate corner and end pieces to choose the opening. Symbols/arrows have whole-tile and matching Left Half / Right Half versions. For a symbol centred on a two-block road seam, put the Left Half on the left and Right Half on the right when looking down on north-facing tiles, with both pieces facing the same way and at the same surface height. Rotate both pieces together for other road directions. The pair preserves the whole symbol size; only its position changes. Both halves come as full blocks and slabs. White centre/edge lines, zig-zags, zebra stripes, give-way marks and stop lines are separate modular pieces. Their joins follow the artwork; white markings do not receive automatic restriction end bars.
-

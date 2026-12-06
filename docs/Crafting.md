@@ -1,6 +1,6 @@
 # Crafting recipes
 
-154 obtainable items have primary crafting or Create assembly recipes and matching recipe-book unlocks. These are the authoritative current patterns.
+160 obtainable items have primary crafting or Create assembly recipes and matching recipe-book unlocks. These are the authoritative current patterns.
 
 Material rules: parent full blocks make slabs (three to six); six asphalt blocks make four stairs. Engineering-brick retaining blocks use two grey terracotta over two individual brick items. Lighting uses luminous components; moving equipment uses mechanisms; frames, benches and signs use their visible materials.
 
@@ -8,16 +8,20 @@ Grids use / between rows and . for empty slots. Ingredient letters are listed pe
 
 | Item | Pattern / ingredients | Output |
 |---|---|---|
-| Automatic Sliding Door | `IGI/IGI/IPI` - I = Iron Ingot, G = Glass Pane, P = Piston | 1 |
-| Automatic Door Sensor | `IRI/RQR` - I = Iron Ingot, R = Redstone, Q = Quartz | 1 |
 | Train Air Horn | `I.I/BCB/.I.`  -  I = Iron Ingot, B = Copper Ingot, C = Note Block | 1 |
+| Automatic Sliding Door | `IGI/IGI/IPI`  -  I = Iron Ingot, G = Glass Pane, P = Piston | 1 |
+| Automatic Door Sensor | `IRI/RQR`  -  I = Iron Ingot, R = Redstone, Q = Quartz | 1 |
 | Under-canopy Strip Light | `NGN`  -  N = Iron Nugget, G = Glowstone | 2 |
+| Classic Footbridge Deck | `I.I/MMM/I.I`  -  I = Iron Ingot, M = Oak Planks | 4 |
+| Classic Footbridge Stairs | `I.M/.MI/M.I`  -  I = Iron Ingot, M = Oak Planks | 4 |
 | Level Crossing Half Barrier | `WWW/RIR/.DP`  -  W = White Wool, R = Red Dye, I = Iron Ingot, D = Redstone, P = Piston | 1 |
 | Long Crossing Barrier | Shapeless: Level Crossing Half Barrier + Iron Ingot + Iron Ingot + White Wool + White Wool + Red Dye | 1 |
 | Level Crossing Controller | `III/RCR/III`  -  I = Iron Ingot, R = Redstone, C = Comparator | 1 |
 | Level Crossing Warning Lights | `R.R/IYI/.D.`  -  R = Red Stained Glass, I = Iron Ingot, Y = Yellow Stained Glass, D = Redstone | 1 |
 | Level Crossing LED Warning Lights | Shapeless: Level Crossing Warning Lights + Glowstone Dust + Redstone | 1 |
 | Crossing Notice Sign | `PBP/PIP/PBP`  -  P = Paper, B = Black Dye, I = Iron Ingot | 2 |
+| Decorative Create Track Overlay | Shapeless: Track + Iron Nugget | 1 |
+| Decorative UK Concrete Track Overlay | Shapeless: UK Concrete Sleeper Track + Iron Nugget | 1 |
 | Display Tile | `III/GBG/IRI`  -  I = Iron Ingot, G = Green Stained Glass, B = Black Stained Glass, R = Redstone | 4 |
 | British Four-Aspect Signal | Shapeless: British Three-Aspect Signal + Yellow Stained Glass + Iron Ingot | 1 |
 | British Four-Aspect LED Signal | Shapeless: British Four-Aspect Signal + Glowstone Dust + Redstone | 1 |
@@ -65,6 +69,8 @@ Grids use / between rows and . for empty slots. Ingredient letters are listed pe
 | Modern Canopy Fascia (Outside Corner) | `FF/F.`  -  F = Modern Canopy Fascia | 3 |
 | Modern Canopy Glazed Roof | Shapeless: Modern Canopy Roof Panel + Glass Pane | 1 |
 | Modern Canopy Roof Panel | `TTT/.D.`  -  T = Iron Trapdoor, D = Blue Dye | 3 |
+| Modern Footbridge Deck | `I.I/MMM/I.I`  -  I = Iron Ingot, M = Smooth Stone | 4 |
+| Modern Footbridge Stairs | `I.M/.MI/M.I`  -  I = Iron Ingot, M = Smooth Stone | 4 |
 | Palisade Security Fence | `INI/INI`  -  I = Iron Ingot, N = Iron Nugget | 4 |
 | Palisade Security Gate | Shapeless: Palisade Security Fence + Palisade Security Fence + Iron Ingot | 1 |
 | Platform Asphalt | Shapeless: Gravel + Gray Concrete + Coal | 2 |

@@ -25,4 +25,3 @@ in each carriage's arrival queue, then the last eligible available carriage for
 manual horn selection. Ordinary steam-whistle activations retain their normal
 audio. To choose the modern horn consistently, use it as the train's whistle
 instrument. Train assembly/disassembly preserves the installed block normally.
-

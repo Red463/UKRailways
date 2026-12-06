@@ -1,8 +1,15 @@
 # Block and item catalogue
 
-This index covers **193 block IDs** and **50 named item entries**, merging shared block/item IDs. IDs use the `ukrailways:` namespace. Internal helper blocks and assembly intermediates are labelled; they are not all separately obtainable items.
+This index covers **199 block IDs** and **50 named item entries**, merging shared block/item IDs. IDs use the `ukrailways:` namespace. Internal helper blocks and assembly intermediates are labelled; they are not all separately obtainable items.
 
 Find materials and output quantities in [Crafting](Crafting.md). Road marking variants come from the Roadworks Workbench; train components also use Create manufacturing. A block state, mount or selected sign face does not necessarily have its own item.
+
+## Decorative track overlays
+
+| Name | ID | Type | Use and instructions |
+| --- | --- | --- | --- |
+| Decorative Create Track Overlay | `decorative_track` | Block | Place in an outer cell; empty-hand use swaps anchor side. Ordinary movable decoration, never functional railway track. [Guide](Decorative-Track-Overlays.md) |
+| Decorative UK Concrete Track Overlay | `decorative_uk_concrete_track` | Block | Place in an outer cell; empty-hand use swaps anchor side. Ordinary movable decoration, never functional railway track. [Guide](Decorative-Track-Overlays.md) |
 
 ## Engineer workwear
 
@@ -67,6 +74,8 @@ Find materials and output quantities in [Crafting](Crafting.md). Road marking va
 | Name | ID | Type | Use and instructions |
 | --- | --- | --- | --- |
 | Under-canopy Strip Light | `canopy_strip_light` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
+| Classic Footbridge Deck | `classic_footbridge_deck` | Block | Build a walkable span and stairs over tracks. Right-click with dye to colour the metalwork. [Guide](Pedestrian-Footbridges.md) |
+| Classic Footbridge Stairs | `classic_footbridge_stairs` | Block | Build a walkable span and stairs over tracks. Right-click with dye to colour the metalwork. [Guide](Pedestrian-Footbridges.md) |
 | Modern Canopy Beam | `modern_canopy_beam` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Modern Canopy Column | `modern_canopy_column` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Modern Canopy Fascia | `modern_canopy_fascia` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
@@ -74,6 +83,8 @@ Find materials and output quantities in [Crafting](Crafting.md). Road marking va
 | Modern Canopy Fascia (Outside Corner) | `modern_canopy_fascia_outer` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Modern Canopy Glazed Roof | `modern_canopy_glazing` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Modern Canopy Roof Panel | `modern_canopy_roof` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
+| Modern Footbridge Deck | `modern_footbridge_deck` | Block | Build a walkable span and stairs over tracks. Right-click with dye to colour the metalwork. [Guide](Pedestrian-Footbridges.md) |
+| Modern Footbridge Stairs | `modern_footbridge_stairs` | Block | Build a walkable span and stairs over tracks. Right-click with dye to colour the metalwork. [Guide](Pedestrian-Footbridges.md) |
 | Platform Asphalt | `platform_asphalt` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Platform Asphalt with Yellow Line | `platform_asphalt_line` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |
 | Platform Asphalt with Yellow Line (Corner) | `platform_asphalt_line_corner` | Block | Use the construction guide for component roles, facing, joining and lighting; help points, poster cases and bins are decorative. [Guide](Station-Construction.md) |

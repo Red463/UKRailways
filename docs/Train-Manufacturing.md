@@ -66,4 +66,3 @@ Packing is shapeless, produces one kit/pack and adds no material surcharge or di
 **To separate an unplaced complete kit or six-car pack, hold it and Shift-right-click in the air.** The held item is consumed even in Creative mode. Contents enter your inventory; anything that does not fit drops beside you. A complete Class 745 first separates into its front/rear packs; unpack each pack again to obtain all twelve vehicles. Individual vehicle kits cannot be unpacked into components.
 
 This does not dismantle trains in the world. [Placement, assembly and scheduled reversal](Train-Kits.md) still use normal Create stations.
-

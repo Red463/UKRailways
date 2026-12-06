@@ -6,6 +6,10 @@ Find it in the Create: UK Railways creative tab near Railway Ballast. Place and 
 
 **Ballast remains separate.** Place existing [Railway Ballast](Railway-Ballast.md) under and beside the track for the bed and shoulders. The track itself contains no ballast mesh or block.
 
+For movable non-functional bridge rails, use the separate
+[decorative track overlays](Decorative-Track-Overlays.md). The UK Concrete Sleeper Track
+described on this page remains genuine Create railway track.
+
 ## Manufacturing
 
 Use the same Create sequenced-assembly machine order as regular track:
@@ -24,4 +28,3 @@ Breaking ordinary track returns its matching track item; Create manages curved-t
 At curve crossings, shared-endpoint forks and straight-through turnouts, overlapping sleeper and fastening volumes are trimmed while retaining their original sprites and interpolated UVs. New cut walls close the mesh. Native rail and girder partials, track placement, train movement and manufacturing remain unchanged. The fallback renderer and Flywheel use the same geometry. Branch edits queue native visual updates; model reload and logout clear the bounded caches.
 
 Discovery uses the curve's two loaded endpoints, a small static-track corridor (eight blocks along an endpoint axis and two laterally), and an index of already-discovered UK curves. Expanded tie samples occupy 16-block spatial cells, allowing independent curved crossings to find each other. The index holds at most 2,048 curves and 256 cells per curve; loaded-owner and block-state checks refresh within five ticks. It does not search the world or force-load chunks. Open or concave replacement meshes that cannot be safely subtracted retain their existing rendering.
-

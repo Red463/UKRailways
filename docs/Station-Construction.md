@@ -28,6 +28,9 @@ See [the complete current crafting guide](Crafting.md) for material-based recipe
 
 ## Suggested build order
 
+Use [pedestrian footbridges](Pedestrian-Footbridges.md) for an elevated crossing between
+platforms. Both classic and modern deck and stair pieces can be coloured with dye.
+
 1. Build retaining walls, asphalt/paving and coping. Rotate edge pieces so the white coping faces the track; place tactile paving and yellow lines behind it, or use combined edges.
 2. Add stairs/ramps and railings, then benches and lighting.
 3. Stack columns, then put beams/brackets above them. Roof panels sit at the bottom of their block so they meet the supports below. Put fascia in the row immediately below exposed roof edges. Mount strip lights in cells immediately below roof panels.

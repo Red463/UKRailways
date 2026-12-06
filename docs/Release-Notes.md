@@ -1,4 +1,8 @@
-# Release notes: 1.0.0-rc.6
+# Release notes: 1.0.0-rc.7
+
+- Classic and modern dyeable pedestrian footbridges with stairs and decks that join at any width.
+- Decorative straight Create and UK concrete track overlays that move with glued Create contraptions.
+- Includes the automatic station door and sensor fixes from rc.6.
 
 This is a **prerelease candidate** for Minecraft 1.21.1, NeoForge 21.1.251 and
 Create 6.0.10. Existing world data and block/item IDs are preserved.
@@ -23,12 +27,8 @@ Create 6.0.10. Existing world data and block/item IDs are preserved.
   signs, tickets, crossings, gantries, track and road-building features documented
   in the player guide.
 
-This release passes 504 Java tests, 84 server GameTests and all 52 Python
-checks. Native door rendering, paired operation and delayed closure were checked
-with six captured views. Existing track rendering fixes are retained. Two-client
-door synchronization, real chunk-unload boundaries, subjective chime quality and
-shader-pack transparency remain separate acceptance checks; compatibility with
-every modpack has not been established.
+The player guides cover installation, footbridge placement and contraption
+assembly. Check the listed dependency versions before updating a modpack.
 
 Download the ordinary JAR from GitHub Releases. Do not put GitHub's automatic
 source ZIP/TAR or an entire release archive in the mods folder.

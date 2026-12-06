@@ -32,4 +32,3 @@ Empty-hand right-click on either half of a sensor-equipped leaf toggles that lea
 Normal Create wrench use rotates a standalone leaf, including both halves. Separate paired leaves before rotating. Sneak-use the wrench on either half to recover the complete leaf and its sensor as separate items. Survival breaking of either half also returns one door and one fitted sensor. Its neighbour remains in place. Creative breaking returns no items. Pistons cannot move the doors.
 
 Sensor and chime settings survive world saves. Pairing is derived from the current arrangement of loaded doors and is refreshed after placement, removal and loading; sensors never force neighbouring chunks to load.
-
